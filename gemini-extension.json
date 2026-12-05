@@ -1,6 +1,6 @@
 {
   "name": "limurse",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "description": "Find, save and book creators on Limurse: search bookable creators, budget with market rate bands, draft a brief, save creators to your brand's lists, then start_booking opens the booking you confirm and pay on limurse.ai.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

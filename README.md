@@ -17,8 +17,9 @@ browser sign-in does not open by itself, run `/mcp auth limurse`.
 
 ## What it can do
 
-- Search bookable creators by niche, city, audience size, content category, brands worked
-  with and verified audience (country, gender, age).
+- Search bookable creators by niche, city, language, audience size, content category, brands
+  worked with, Inner Circle membership, shopping storefront (Amazon, LTK, ShopMy and more) and
+  verified audience (country, gender, age).
 - Read a creator's public profile.
 - Benchmark market rates for posts, stories and videos by niche, as bands.
 - Turn your campaign details into an editable brief.

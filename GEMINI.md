@@ -8,7 +8,8 @@ account the first time a tool is called (or with `/mcp auth limurse`).
 ## Tools
 
 - `search_creators`: search bookable creators by niche, city, audience size, content category
-  and brands worked with, and by first-party audience: `audience_verified=true` keeps creators
+  and brands worked with, by `language` (ISO code or English name), `inner_circle_only` and
+  `storefront` (a shopping program such as `amazon`, `ltk` or `shopmy`), and by first-party audience: `audience_verified=true` keeps creators
   whose follower numbers come from an account they connected, and `audience_country`,
   `audience_gender` and `audience_age_bucket` (each with an optional minimum `_pct`) filter on
   where that audience is and who it is. Returns public profile cards only, never contact
