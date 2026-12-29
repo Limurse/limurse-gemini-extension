@@ -35,16 +35,26 @@ account the first time a tool is called (or with `/mcp auth limurse`).
 - `get_my_account`: the signed-in Limurse account and the brand workspaces it has a seat on,
   with ids. Call it first when the user says "my campaigns" or "my saved creators" and may
   have more than one brand.
-- `list_my_campaigns`: the campaigns of one of those workspaces.
+- `list_my_campaigns`: the campaigns on those workspaces, newest first. `status` is draft,
+  active, completed or archived. Pass `next_offset` back as `offset` until null for more.
 - `list_saved_creators`: the creators saved to a workspace, optionally one named list.
+  For a shortlist review, confirm the workspace if ambiguous. Pass `next_offset` back as
+  `offset` with the same workspace and list until null, even after an empty page. If you
+  stop early, disclose partial coverage. Check the strongest matches with
+  `get_creator_profile` and compare their experience, location and reach against the
+  brief. Include profile links and flag missing evidence. A comparison alone saves nothing.
 - `save_creator`: save a creator to a workspace's saved creators (and optionally a named
   list) when the user asks. Saving does not contact or notify the creator.
+- `save_shortlist`: save up to 25 creators to one named list in a single call, when the user
+  asks to save a shortlist. Tell them about any handle returned in `not_found`.
+- `get_plans`: Limurse's plans with current prices and the link where the user subscribes
+  themselves. It buys nothing.
 
 ## Rules
 
-- Nothing in this extension books, pays, messages or spends anything. The only tool that
-  changes anything is `save_creator`, and it only adds a creator to the user's own saved
-  list; call it only when the user asks. A booking happens only when the human opens the
+- Nothing in this extension books, pays, messages or spends anything. The only tools that
+  change anything are `save_creator` and `save_shortlist`, and they only add creators to the
+  user's own saved lists; call them only when the user asks. A booking happens only when the human opens the
   `start_booking` link and completes it on limurse.ai. Say so whenever the user asks to book,
   pay or confirm.
 - Put a place in `location` and a niche in `niche` rather than writing a sentence into
